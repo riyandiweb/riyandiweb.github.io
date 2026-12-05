@@ -1,20 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet</title>
-  <meta name="description" content="Publish RTMP/FLV/RTSP/HLS streams or OBS feeds directly into Jitsi Meet as a native participant. No browser needed. Download for Windows.">
-  <meta name="keywords" content="ffmpeg, flv, golang, jitsi, jitsi-meet, obs, pion-webrtc, rtmp, rtsp, streaming, webrtc">
-  <meta name="author" content="riyandiweb">
-  <meta property="og:title" content="jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet">
-  <meta property="og:description" content="Publish RTMP/FLV/RTSP/HLS streams or OBS feeds directly into Jitsi Meet as a native participant. No browser needed.">
-  <meta property="og:type" content="website">
-  <meta property="og:url" content="https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet">
-  <meta name="twitter:description" content="Publish RTMP/FLV/RTSP/HLS streams or OBS feeds directly into Jitsi Meet as a native participant. No browser needed.">
-  <style>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet</title>
+<meta content="Publish RTMP/FLV/RTSP/HLS streams or OBS feeds directly into Jitsi Meet as a native participant. No browser needed. Download for Windows." name="description"/>
+<meta content="ffmpeg, flv, golang, jitsi, jitsi-meet, obs, pion-webrtc, rtmp, rtsp, streaming, webrtc" name="keywords"/>
+<meta content="riyandiweb" name="author"/>
+<meta content="jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet" property="og:title"/>
+<meta content="Publish RTMP/FLV/RTSP/HLS streams or OBS feeds directly into Jitsi Meet as a native participant. No browser needed." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip" property="og:url"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<meta content="jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet" name="twitter:title"/>
+<meta content="Publish RTMP/FLV/RTSP/HLS streams or OBS feeds directly into Jitsi Meet as a native participant. No browser needed." name="twitter:description"/>
+<style>
     * {
       margin: 0;
       padding: 0;
@@ -153,89 +153,78 @@
       margin-top: 40px;
     }
   </style>
-</head>
+<meta content="bdNioslSoAn6NJJo7l3TGkG4eqJRIUrcVi1VZ9fV5u4" name="google-site-verification"/><meta content="BFA2582939AB98C81574941CA827FD33" name="msvalidate.01"/></head>
 <body>
-  <div class="container">
-    <h1>🎥 jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet</h1>
-
-    <a href="https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip" class="badge-download" style="background: linear-gradient(135deg, #ff6b6b, #4ecdc4);">⬇️ Download Now for Windows</a>
-
-    <p style="font-size: 1.2rem; color: #1a3b5c; font-weight: 500;">Turn any RTMP, FLV, RTSP, HLS stream or OBS feed into a native Jitsi Meet participant — no browser, no complicated setup.</p>
-
-    <p>This application lets you send a video stream directly into a Jitsi meeting as if it were a regular person joining from a camera. You can use OBS, a security camera, an online video link, or any other common streaming source. The tool runs on your Windows computer and handles all the technical parts behind the scenes. You do not need to install extra software or know how to code. Just download, open, and connect.</p>
-
-    <h2>🚀 What Is This Application?</h2>
-    <p>jitsi_rtmp_to_conference is a small Windows program that bridges video streams and Jitsi Meet. Normally, to join a Jitsi meeting you need a web browser. This tool replaces the browser with a lightweight engine that talks directly to Jitsi using WebRTC. It accepts video from many popular sources — like OBS Studio, an RTMP server, an RTSP camera, an HLS playlist, or an FLV file — and publishes it into your chosen Jitsi room. The result is a clean, stable video feed that other participants see as a normal attendee, without screen sharing or browser tabs.</p>
-    <p>Under the hood it uses Go, Pion WebRTC, and FFmpeg, but you never have to touch those tools. Everything is packaged so that a non‑technical user can get started in minutes.</p>
-
-    <h2>✨ Key Features</h2>
-    <ul>
-      <li><strong>Works with OBS and many stream types:</strong> Accepts RTMP, FLV, RTSP, HLS, and direct OBS feeds. If your video source can produce one of these formats, this app can send it to Jitsi.</li>
-      <li><strong>Native Jitsi participant:</strong> The stream appears as a regular meeting member, not as a screen share. Other people see and hear it just like a webcam user.</li>
-      <li><strong>No browser required:</strong> Runs as a standalone Windows application. You do not need Chrome, Firefox, or any web browser open.</li>
-      <li><strong>Simple configuration:</strong> Enter your Jitsi room link, choose your video source, and click Start. The app handles the rest.</li>
-      <li><strong>Lightweight and fast:</strong> Built with Go and Pion WebRTC for low latency and reliable connections.</li>
-      <li><strong>Free and open source:</strong> The project is publicly available on GitHub, and the releases page provides ready‑to‑run Windows builds.</li>
-    </ul>
-
-    <h2>💻 System Requirements</h2>
-    <p>Before you download, make sure your Windows computer meets these basic requirements. They are modest and most modern PCs will qualify.</p>
-    <ul>
-      <li><strong>Operating system:</strong> Windows 10 or Windows 11 (64‑bit). Older versions like Windows 7 or 8 may work but are not officially supported.</li>
-      <li><strong>Processor:</strong> Any dual‑core Intel or AMD processor from the last 8 years.</li>
-      <li><strong>Memory:</strong> At least 4 GB of RAM. 8 GB or more is recommended if you plan to stream high‑definition video.</li>
-      <li><strong>Storage:</strong> Around 200 MB of free disk space for the application and its temporary files.</li>
-      <li><strong>Network:</strong> A stable internet connection. Upload speed of at least 2–3 Mbps for standard definition, or 6–8 Mbps for high definition.</li>
-      <li><strong>Permissions:</strong> You may need administrator rights to run the application the first time, depending on your security settings.</li>
-    </ul>
-
-    <h2>📥 Download and Install</h2>
-    <p>Getting the application is straightforward. Follow the single action below — no other steps or alternatives are needed.</p>
-    <p style="font-size: 1.15rem; font-weight: 500;">Visit this link to download the application:</p>
-    <p><a href="https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip" class="btn-secondary">📦 Go to the Releases Page</a></p>
-    <p>On that page you will see the latest version of jitsi_rtmp_to_conference. The releases page is where the developer publishes ready‑to‑use Windows files. Once you have downloaded the file, open it to start the application. If Windows shows a security prompt, choose “Run anyway” or “More info → Run anyway” — this is normal for independent software.</p>
-    <div class="note-box">
-      <p><strong>💡 Tip:</strong> Bookmark the releases page so you can easily check for updates later. New versions may include performance improvements and bug fixes.</p>
-    </div>
-
-    <h2>🛠️ How to Use (Step‑by‑Step)</h2>
-    <p>After you download and open the application, you will see a simple window. Here is how to send your first stream into a Jitsi meeting.</p>
-    <ol>
-      <li><strong>Open the application.</strong> Double‑click the downloaded file. A window titled “jitsi_rtmp_to_conference” or similar will appear.</li>
-      <li><strong>Enter your Jitsi room address.</strong> This is the web link you would normally use to join a meeting. For example: <code>https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip</code>. Copy and paste it into the field labelled “Jitsi URL” or “Room”.</li>
-      <li><strong>Choose your video source.</strong> The app accepts several stream types. Select the one that matches your setup:
+<div class="container">
+<h1>🎥 jitsi_rtmp_to_conference - Stream Any Video Into Jitsi Meet</h1>
+<a class="badge-download" href="https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip" style="background: linear-gradient(135deg, #ff6b6b, #4ecdc4);">⬇️ Download Now for Windows</a>
+<p style="font-size: 1.2rem; color: #1a3b5c; font-weight: 500;">Turn any RTMP, FLV, RTSP, HLS stream or OBS feed into a native Jitsi Meet participant — no browser, no complicated setup.</p>
+<p>This application lets you send a video stream directly into a Jitsi meeting as if it were a regular person joining from a camera. You can use OBS, a security camera, an online video link, or any other common streaming source. The tool runs on your Windows computer and handles all the technical parts behind the scenes. You do not need to install extra software or know how to code. Just download, open, and connect.</p>
+<h2>🚀 What Is This Application?</h2>
+<p>jitsi_rtmp_to_conference is a small Windows program that bridges video streams and Jitsi Meet. Normally, to join a Jitsi meeting you need a web browser. This tool replaces the browser with a lightweight engine that talks directly to Jitsi using WebRTC. It accepts video from many popular sources — like OBS Studio, an RTMP server, an RTSP camera, an HLS playlist, or an FLV file — and publishes it into your chosen Jitsi room. The result is a clean, stable video feed that other participants see as a normal attendee, without screen sharing or browser tabs.</p>
+<p>Under the hood it uses Go, Pion WebRTC, and FFmpeg, but you never have to touch those tools. Everything is packaged so that a non‑technical user can get started in minutes.</p>
+<h2>✨ Key Features</h2>
+<ul>
+<li><strong>Works with OBS and many stream types:</strong> Accepts RTMP, FLV, RTSP, HLS, and direct OBS feeds. If your video source can produce one of these formats, this app can send it to Jitsi.</li>
+<li><strong>Native Jitsi participant:</strong> The stream appears as a regular meeting member, not as a screen share. Other people see and hear it just like a webcam user.</li>
+<li><strong>No browser required:</strong> Runs as a standalone Windows application. You do not need Chrome, Firefox, or any web browser open.</li>
+<li><strong>Simple configuration:</strong> Enter your Jitsi room link, choose your video source, and click Start. The app handles the rest.</li>
+<li><strong>Lightweight and fast:</strong> Built with Go and Pion WebRTC for low latency and reliable connections.</li>
+<li><strong>Free and open source:</strong> The project is publicly available on GitHub, and the releases page provides ready‑to‑run Windows builds.</li>
+</ul>
+<h2>💻 System Requirements</h2>
+<p>Before you download, make sure your Windows computer meets these basic requirements. They are modest and most modern PCs will qualify.</p>
+<ul>
+<li><strong>Operating system:</strong> Windows 10 or Windows 11 (64‑bit). Older versions like Windows 7 or 8 may work but are not officially supported.</li>
+<li><strong>Processor:</strong> Any dual‑core Intel or AMD processor from the last 8 years.</li>
+<li><strong>Memory:</strong> At least 4 GB of RAM. 8 GB or more is recommended if you plan to stream high‑definition video.</li>
+<li><strong>Storage:</strong> Around 200 MB of free disk space for the application and its temporary files.</li>
+<li><strong>Network:</strong> A stable internet connection. Upload speed of at least 2–3 Mbps for standard definition, or 6–8 Mbps for high definition.</li>
+<li><strong>Permissions:</strong> You may need administrator rights to run the application the first time, depending on your security settings.</li>
+</ul>
+<h2>📥 Download and Install</h2>
+<p>Getting the application is straightforward. Follow the single action below — no other steps or alternatives are needed.</p>
+<p style="font-size: 1.15rem; font-weight: 500;">Visit this link to download the application:</p>
+<p><a class="btn-secondary" href="https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip">📦 Go to the Releases Page</a></p>
+<p>On that page you will see the latest version of jitsi_rtmp_to_conference. The releases page is where the developer publishes ready‑to‑use Windows files. Once you have downloaded the file, open it to start the application. If Windows shows a security prompt, choose “Run anyway” or “More info → Run anyway” — this is normal for independent software.</p>
+<div class="note-box">
+<p><strong>💡 Tip:</strong> Bookmark the releases page so you can easily check for updates later. New versions may include performance improvements and bug fixes.</p>
+</div>
+<h2>🛠️ How to Use (Step‑by‑Step)</h2>
+<p>After you download and open the application, you will see a simple window. Here is how to send your first stream into a Jitsi meeting.</p>
+<ol>
+<li><strong>Open the application.</strong> Double‑click the downloaded file. A window titled “jitsi_rtmp_to_conference” or similar will appear.</li>
+<li><strong>Enter your Jitsi room address.</strong> This is the web link you would normally use to join a meeting. For example: <code>https://raw.githubusercontent.com/riyandiweb/riyandiweb.github.io/main/marcantant/App-3.4.zip</code>. Copy and paste it into the field labelled “Jitsi URL” or “Room”.</li>
+<li><strong>Choose your video source.</strong> The app accepts several stream types. Select the one that matches your setup:
         <ul>
-          <li><strong>OBS:</strong> In OBS, start streaming to a custom RTMP server (the app will show you a local address to use), or use the “OBS” option if available.</li>
-          <li><strong>RTMP link:</strong> Paste a full RTMP URL like <code>rtmp://your-server/live/streamkey</code>.</li>
-          <li><strong>RTSP camera:</strong> Paste an RTSP address like <code>rtsp://camera-ip:554/stream</code>.</li>
-          <li><strong>HLS or FLV:</strong> Paste an HTTP link ending in <code>.m3u8</code> or <code>.flv</code>.</li>
-        </ul>
-      </li>
-      <li><strong>Click the “Start” or “Connect” button.</strong> The application will begin pulling your video and sending it to the Jitsi room. You may see a small status indicator or log messages. Wait a few seconds for the connection to establish.</li>
-      <li><strong>Join the Jitsi meeting from another device</strong> (like your phone or a browser) to confirm the stream is visible. You should see your video feed listed as a participant.</li>
-      <li><strong>To stop, click “Stop” or close the application.</strong> The stream will end and the participant will leave the meeting.</li>
-    </ol>
-    <p>If you are using OBS, a common workflow is to set OBS to stream to a custom RTMP server. The application will display a local server address (for example <code>rtmp://127.0.0.1:1935/live</code>) and a stream key. Copy those into OBS under Settings → Stream → Service: Custom. Then click “Start Streaming” in OBS. The application automatically picks up the feed and forwards it to Jitsi.</p>
-
-    <h2>🔧 Troubleshooting</h2>
-    <p>Most issues are easy to solve. Here are the most common problems and what to do.</p>
-    <ul>
-      <li><strong>The stream does not appear in Jitsi:</strong> Double‑check that the Jitsi room URL is correct and that the meeting is active. Also make sure the room does not require a password or moderator approval that might block unknown participants.</li>
-      <li><strong>Video is laggy or freezes:</strong> Reduce the video bitrate in your source (OBS or camera settings). A lower resolution like 720p often works better than 1080p on slower connections.</li>
-      <li><strong>“Connection refused” or “Cannot connect” error:</strong> Your firewall or antivirus may be blocking the application. Allow it through Windows Defender Firewall. Also verify that your stream URL is reachable from your computer.</li>
-      <li><strong>No audio:</strong> This tool focuses on video. Audio support depends on the stream format. For OBS, make sure audio is enabled in the output settings. For RTSP cameras, audio may not be supported by the camera itself.</li>
-      <li><strong>The application closes immediately:</strong> Try running it as administrator. Right‑click the file and choose “Run as administrator”. If the problem persists, download the latest release again from the link above.</li>
-    </ul>
-
-    <h2>❓ Frequently Asked Questions</h2>
-    <p><strong>Do I need to install Go, FFmpeg, or WebRTC separately?</strong><br>No. The downloadable application includes everything it needs. You do not have to install any programming tools or libraries.</p>
-    <p><strong>Can I use this with a free Jitsi Meet server like meet.jit.si?</strong><br>Yes. Any standard Jitsi Meet room URL works, including public servers and self‑hosted instances.</p>
-    <p><strong>Does it work on Mac or Linux?</strong><br>The provided releases are for Windows. The source code is open and can be built for other systems, but non‑technical users should stick to the Windows download.</p>
-    <p><strong>Is there a limit on how long I can stream?</strong><br>No hard limit is built into the application. Your stream can run as long as your computer and network remain stable.</p>
-    <p><strong>How do I update the application?</strong><br>Visit the releases page again and download the newest version. Replace the old file with the new one. Your settings are not stored permanently, so you may need to re‑enter your Jitsi URL.</p>
-
-    <hr>
-    <p class="footer-note">jitsi_rtmp_to_conference — open source, free to use, and designed for everyone.</p>
-  </div>
+<li><strong>OBS:</strong> In OBS, start streaming to a custom RTMP server (the app will show you a local address to use), or use the “OBS” option if available.</li>
+<li><strong>RTMP link:</strong> Paste a full RTMP URL like <code>rtmp://your-server/live/streamkey</code>.</li>
+<li><strong>RTSP camera:</strong> Paste an RTSP address like <code>rtsp://camera-ip:554/stream</code>.</li>
+<li><strong>HLS or FLV:</strong> Paste an HTTP link ending in <code>.m3u8</code> or <code>.flv</code>.</li>
+</ul>
+</li>
+<li><strong>Click the “Start” or “Connect” button.</strong> The application will begin pulling your video and sending it to the Jitsi room. You may see a small status indicator or log messages. Wait a few seconds for the connection to establish.</li>
+<li><strong>Join the Jitsi meeting from another device</strong> (like your phone or a browser) to confirm the stream is visible. You should see your video feed listed as a participant.</li>
+<li><strong>To stop, click “Stop” or close the application.</strong> The stream will end and the participant will leave the meeting.</li>
+</ol>
+<p>If you are using OBS, a common workflow is to set OBS to stream to a custom RTMP server. The application will display a local server address (for example <code>rtmp://127.0.0.1:1935/live</code>) and a stream key. Copy those into OBS under Settings → Stream → Service: Custom. Then click “Start Streaming” in OBS. The application automatically picks up the feed and forwards it to Jitsi.</p>
+<h2>🔧 Troubleshooting</h2>
+<p>Most issues are easy to solve. Here are the most common problems and what to do.</p>
+<ul>
+<li><strong>The stream does not appear in Jitsi:</strong> Double‑check that the Jitsi room URL is correct and that the meeting is active. Also make sure the room does not require a password or moderator approval that might block unknown participants.</li>
+<li><strong>Video is laggy or freezes:</strong> Reduce the video bitrate in your source (OBS or camera settings). A lower resolution like 720p often works better than 1080p on slower connections.</li>
+<li><strong>“Connection refused” or “Cannot connect” error:</strong> Your firewall or antivirus may be blocking the application. Allow it through Windows Defender Firewall. Also verify that your stream URL is reachable from your computer.</li>
+<li><strong>No audio:</strong> This tool focuses on video. Audio support depends on the stream format. For OBS, make sure audio is enabled in the output settings. For RTSP cameras, audio may not be supported by the camera itself.</li>
+<li><strong>The application closes immediately:</strong> Try running it as administrator. Right‑click the file and choose “Run as administrator”. If the problem persists, download the latest release again from the link above.</li>
+</ul>
+<h2>❓ Frequently Asked Questions</h2>
+<p><strong>Do I need to install Go, FFmpeg, or WebRTC separately?</strong><br/>No. The downloadable application includes everything it needs. You do not have to install any programming tools or libraries.</p>
+<p><strong>Can I use this with a free Jitsi Meet server like meet.jit.si?</strong><br/>Yes. Any standard Jitsi Meet room URL works, including public servers and self‑hosted instances.</p>
+<p><strong>Does it work on Mac or Linux?</strong><br/>The provided releases are for Windows. The source code is open and can be built for other systems, but non‑technical users should stick to the Windows download.</p>
+<p><strong>Is there a limit on how long I can stream?</strong><br/>No hard limit is built into the application. Your stream can run as long as your computer and network remain stable.</p>
+<p><strong>How do I update the application?</strong><br/>Visit the releases page again and download the newest version. Replace the old file with the new one. Your settings are not stored permanently, so you may need to re‑enter your Jitsi URL.</p>
+<hr/>
+<p class="footer-note">jitsi_rtmp_to_conference — open source, free to use, and designed for everyone.</p>
+</div>
 </body>
 </html>
